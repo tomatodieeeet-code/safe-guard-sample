@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#101e30">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; font-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>안전지킴 방재 · 소방시설 점검 | 가상 연습작 · AI 제작</title>
+<style>@font-face{font-family:Pretendard;src:url("PretendardVariable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#101e30;--red:#d83121;--muted:#505e6f;--rule:#dce2e8;--nav:80px;--side:6vw;scroll-padding-top:var(--nav);scroll-padding-bottom:86px;scroll-behavior:smooth}
+body,h1,h2,h3,p,ol,ul{margin:0}body{font:450 17px/1.65 Pretendard,"Apple SD Gothic Neo",sans-serif;color:var(--ink);letter-spacing:-.034em;word-break:keep-all;overflow-wrap:break-word}
+button,input,select{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0}button,a,summary,select{cursor:pointer}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible,button:focus-visible,input:focus,select:focus{outline:3px solid #2586ec;outline-offset:4px}
+.skip{position:fixed;top:-100px;z-index:99;background:#fff;padding:12px}.skip:focus{top:10px}
+.wrap{max-width:1200px;width:calc(100% - var(--side)*2);margin:auto}
+.ico{width:21px;height:21px;flex:none}header{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 1px 0 #07193212}
+.mast,nav,.brand,.topcta,.button,.actions,.see,.line,.offers li,.dockcopy,.dock .wrap,footer .wrap,.up{display:flex;align-items:center}
+.mast,.dock .wrap{justify-content:space-between;height:var(--nav)}.brand{gap:9px;font-size:25px;font-weight:840;letter-spacing:-.06em;line-height:1}.mark{width:35px;height:40px}.brand b{font-weight:840;color:var(--red)}
+nav{gap:clamp(22px,3.6vw,58px);font-size:16.5px;font-weight:630}nav a{padding:14px 0}nav a:hover,summary:hover,.question,.red{color:var(--red)}
+.topcta{gap:19px;color:white;background:var(--ink);border-radius:7px;padding:10px 20px;font-size:15px;font-weight:670}.topcta .ico{width:17px}.topcta:hover{background:#263b53}
+#hamb,.mobile{display:none}
+.hero{position:relative;isolation:isolate;background:#091828;color:white;overflow:hidden}
+.art,.art:after{position:absolute;inset:0;z-index:-1}.art img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:66% 39%}.art:after{content:"";z-index:0;background:linear-gradient(90deg,#061526d9 0%,#061526a8 30%,#06152639 57%,transparent 79%)}
+.lead{padding-block:clamp(60px,5vw,94px) clamp(64px,5.2vw,100px)}
+.line{font-weight:730;font-size:15px;color:var(--red);gap:12px;letter-spacing:-.014em}.line:before{content:"";width:29px;height:3px;background:currentColor}.hero .line{color:white;font-size:17px}.hero .line:before,#contact .line:before{background:#ff4e39}
+h1{font-weight:770;font-size:clamp(46px,4.8vw,74px);line-height:1.13;letter-spacing:-.052em;margin:21px 0 20px}
+h1 span:first-child{display:block;font-size:clamp(19px,1.72vw,26px);font-weight:520;letter-spacing:-.04em;color:#f0f4f8;line-height:1.4;margin-bottom:11px}
+.period{color:#ff4b35}.lead p{color:#e2e8f1;font-size:clamp(16px,1.24vw,19px);line-height:1.65}
+.actions{gap:31px;margin-top:33px}.button{border-radius:7px;font-weight:690;background:var(--red);color:#fff;min-height:56px;padding:0 24px;gap:24px;justify-content:center;transition:background .16s}.button:hover{background:#b82514}.button svg,.see svg{transition:transform .2s}.button:hover svg{transform:translateX(4px)}.see{gap:10px;font-size:16px;font-weight:650;padding:12px 0}.see:hover svg{transform:translateY(3px)}.see .ico{width:18px}
+.tag{position:absolute;right:2%;bottom:18px;font-size:12px;letter-spacing:0;color:white;border:1px solid #ffffff55;background:#061524a8;border-radius:4px;padding:3px 10px}
+.offers{border-bottom:1px solid var(--rule)}ul,ol{list-style:none;padding:0}.offers ul{display:grid;grid-template-columns:repeat(4,1fr);padding:30px 0}.offers li{font-weight:680;gap:10px;justify-content:center;border-right:1px solid var(--rule);line-height:1.36}.offers li:last-child{border:none}.offers svg,.dockcopy svg{color:var(--red)}
+section{padding-block:clamp(76px,7.2vw,114px)}.head h2{font-size:clamp(32px,3.1vw,49px);line-height:1.21;letter-spacing:-.055em;font-weight:760;margin:15px 0 11px}.head h2 small{font-size:.6em;color:var(--muted);font-weight:600}section p{color:var(--muted)}
+.concerns,.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:43px}.concerns{border-top:2px solid var(--ink)}article{padding:6px 24px 0;border-left:1px solid var(--rule);margin-top:35px}
+article:first-child{padding-left:0;border:none}article:last-child{padding-right:0}
+.ill{width:43px;height:43px;display:block;margin-bottom:26px}.question{font-size:16px;font-weight:650}h3{font-size:23px;line-height:1.35;font-weight:730;letter-spacing:-.045em;margin:8px 0 12px}article p,.steps p{font-size:16px}
+#price,#faq{background:#f4f7fa}.split{display:grid;grid-template-columns:35fr 59fr;gap:6%}.split .head h2{font-size:clamp(34px,2.8vw,44px)}
+table{background:white;width:100%;border-collapse:collapse;text-align:left;border-top:2px solid var(--ink)}
+th,td{padding:21px 18px;border-bottom:1px solid var(--rule);line-height:1.5;font-size:16px}th{font-weight:660}thead{background:#e7edf3}td:last-child{font-weight:690}td:last-child,thead th:last-child{text-align:right}th small{display:block;font-size:.86em;color:var(--muted);font-weight:480}.fine{font-size:14px;margin-top:16px}
+.steps li{position:relative;padding-right:30px}.steps li:last-child{padding:0}.steps em{color:var(--red);font:730 22px/1 Pretendard,sans-serif;letter-spacing:-.025em}.steps li:before{content:"";position:absolute;left:43px;right:18px;top:14px;height:1px;background:#cfd7df}.steps li:last-child:before{display:none}.steps h3{margin-top:15px}
+.faqs{border-top:2px solid var(--ink)}details{border-bottom:1px solid #d1dae3}summary{position:relative;padding:23px 34px 23px 31px;list-style:none;font-weight:650;font-size:19px;line-height:1.4}summary::-webkit-details-marker{display:none}summary:before{content:"Q";color:var(--red);position:absolute;left:0;font-weight:730}summary:after{position:absolute;content:"+";right:4px;font-size:25px;top:50%;transform:translateY(-50%);font-weight:400}details[open] summary:after{content:"−"}details p{padding:0 25px 24px 31px}
+#contact{background:var(--ink);color:#fff}#contact .line{color:#fff}#contact p{color:#d3deeb}.note{font-size:15px}form{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}label{font-weight:600;font-size:16px;display:grid;gap:7px}input,select{min-width:0;width:100%;background:white;color:var(--ink);height:53px;border-radius:6px;padding:0 14px;font-weight:490}input::placeholder{color:#657385}form .button{align-self:end;min-height:53px}#result{grid-column:1/-1;font-size:14px}#result.ok{font-weight:700;color:white;background:#294462;border-radius:6px;padding:12px}
+footer{padding:36px 0}footer .wrap{gap:30px}footer p{color:var(--muted);font-size:14px}.up{border:1px solid var(--rule);border-radius:50%;width:44px;height:44px;justify-content:center;transform:rotate(180deg);margin-left:auto}
+.dock{position:fixed;z-index:8;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -4px 24px #0a254010;border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom);transition:transform .2s}.dock.hide{transform:translateY(110%);visibility:hidden}.dock .wrap{height:78px}.dockcopy{gap:10px}.dockcopy span{color:var(--muted);font-size:14.5px;border-left:1px solid #cbd3dc;padding-left:17px;margin-left:8px;line-height:1.2}.dock .button{min-height:49px;gap:30px}.dock .button span{display:none}
+@media(max-width:1080px){
+:root{--side:4.5vw}.concerns{grid-template-columns:1fr 1fr;gap:28px}.concerns article{padding:0 22px 0 0;border:0;margin:0}.concerns{padding-top:30px}.offers li{font-size:15px}.dockcopy span{display:none}.split{grid-template-columns:32fr 64fr;gap:4%}.lead p{max-width:49%}.art:after{background:linear-gradient(90deg,#061526ed 0%,#061526ba 42%,transparent 82%)}.steps li{padding-right:22px}
+}
+@media(max-width:880px){
+:root{--nav:66px}.brand{font-size:22px}.mark{width:29px}.topcta{display:none}nav{font-size:15px;gap:20px}.offers li{gap:6px}.offers li svg{width:16px}.split{grid-template-columns:1fr;gap:28px}.steps{grid-template-columns:1fr 1fr;gap:30px}.steps li:before{right:0}.art img{object-position:59% 40%}.actions{gap:18px}.lead p{font-size:16px}.button{font-size:16px;gap:14px;padding-inline:18px}.lead{padding-block:52px}
+}
+@media(max-width:720px){
+:root{--side:6vw;--nav:62px}body{font-size:16px}.brand{font-size:21px;gap:6px}.mark{width:28px;height:33px}
+nav{display:none}header.open nav{display:grid;position:absolute;inset:100% 0 auto;background:white;padding:8px var(--side) 14px;gap:0;box-shadow:0 14px 22px #0c1a2f23;border-top:1px solid var(--rule)}nav a{padding:12px 0}
+#hamb{display:grid;place-content:center;gap:5px;width:44px;height:44px;margin-right:-9px}#hamb i{width:23px;height:2px;background:var(--ink)}.open i:nth-child(1){transform:translateY(7px) rotate(45deg)}.open i:nth-child(2){opacity:0}.open i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.art{position:relative;height:clamp(204px,61vw,310px)}.art img{object-position:85% 50%}.art:after{background:linear-gradient(0deg,#091828,rgba(9,24,40,.72) 12%,transparent 50%)}
+.tag{font-size:11px;right:auto;left:var(--side);top:14px;bottom:auto;padding:2px 7px}.lead{padding:0 0 28px;margin-top:-30px;position:relative}.hero .line{font-size:14px;gap:9px}.line:before{width:22px;height:2px}
+h1{font-size:clamp(32px,10.5vw,49px);line-height:1.135;margin:12px 0 15px}h1 span:first-child{font-size:clamp(16px,4.4vw,20px);margin-bottom:8px}
+.lead p{font-size:clamp(15px,4.12vw,17px);max-width:none;line-height:1.55}.mobile{display:block}.actions{margin-top:12px}.actions .button{display:none}.see{font-size:15px;min-height:44px;padding:6px 0;gap:9px;border-bottom:1px solid #8f9baa}.see svg{width:16px}
+.offers ul{grid-template-columns:1fr 1.12fr;padding:22px 0;gap:15px 0}.offers li{justify-content:flex-start;font-size:clamp(13px,3.7vw,16px);border:none;gap:5px}
+section{padding-block:55px}.head h2,.split .head h2{font-size:clamp(27px,7.8vw,36px);margin:12px 0 9px;line-height:1.26}.line{font-size:14px}.concerns,.steps{grid-template-columns:1fr;gap:0;margin-top:23px;padding:0}
+.concerns article,.steps li,.steps li:last-child{display:grid;grid-template-columns:34px 1fr;gap:17px;padding:25px 0;border-bottom:1px solid var(--rule)}
+.ill{width:34px;height:34px;margin-top:2px}.question{font-size:14px}.steps li:last-child,article:last-child{border:none!important;padding-bottom:0!important}h3,.steps h3{font-size:20px;margin:5px 0 8px}.steps h3{margin-top:0}article p,.steps p{font-size:15.5px;line-height:1.58}.steps em{font-size:20px;margin-top:3px}.steps li:before{display:none}
+th,td{padding:15px 6px;font-size:clamp(13px,3.65vw,16px)}th:first-child{width:39%;padding-left:10px}th:last-child,td:last-child{width:35%;padding-right:10px}th small{font-size:12px}.fine{font-size:13px}.split{gap:24px}
+summary{padding:19px 24px 19px 23px;font-size:16px}details p{padding:0 8px 18px 23px;font-size:15px}summary:after{right:0}
+form{grid-template-columns:minmax(0,1fr);gap:14px}#result{text-align:center}.note{margin-top:5px}form .button{margin-top:6px}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:14px}footer p{grid-row:2;grid-column:1/-1;font-size:13px}.up{grid-column:2;grid-row:1}
+.dock .wrap{height:74px}.dock .button{width:100%;gap:12px;min-height:52px;font-size:17px}.dockcopy{display:none}.dock .button span{display:block;font-size:14px;font-weight:540;border-right:1px solid #ffffff80;padding-right:12px;line-height:1}.dock .button svg{width:19px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+.process{display:grid;grid-template-columns:44% 1fr;gap:7%;align-items:center}
+.cafe{display:block;width:100%;height:100%;min-height:0;max-height:620px;object-fit:cover;object-position:42% 48%;border-radius:12px}
+.process h2{font-size:clamp(30px,2.76vw,41px);text-wrap:balance}
+.process .steps{display:block;margin-top:25px}.process .steps li{display:grid;grid-template-columns:30px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--rule);border-bottom:0}
+.process .steps li:before{display:none}.process .steps h3{font-size:20px;margin:0 0 4px}.process .steps em{font-size:17px;line-height:1.6}
+.process .steps li:last-child{padding-bottom:0}.concerns h3{text-wrap:balance}
+@media(min-width:721px){.dock .button{gap:16px}.head h2{letter-spacing:-.048em}}
+@media(max-width:880px){.process{grid-template-columns:38% 1fr;gap:5%}}
+@media(max-width:720px){.process{display:flex;flex-direction:column;gap:20px;align-items:stretch}.process>div{display:contents}.process .head{order:-1}.process .steps{margin:0}.cafe{aspect-ratio:1.35;height:auto}.process h2{font-size:clamp(27px,7.8vw,36px)}.process .steps li{grid-template-columns:25px 1fr;gap:12px}.process .steps li:first-child{border-top:0;padding-top:0}.head h2{text-wrap:balance}.offers li{letter-spacing:-.045em}.dock .button{gap:10px}.dock .button span{font-size:14px}}
+</style></head>
+<body id="top"><a class="skip" href="#main">본문으로 건너뛰기</a>
+<header><div class="wrap mast">
+<a class="brand" href="#top"><svg viewBox="0 0 42 46" class="mark" aria-hidden="true"><path fill="#ea3727" d="M21 1 40 8v12q0 15-19 25Q2 35 2 20V8Z"/><path fill="white" d="M21 6 35 11v9q0 11-14 19Q7 31 7 20v-9z"/><path fill="#e53626" d="M20.6 34c-6.7-2.6-10.1-7.6-9-13.5 1.1 1.8 2 2.3 3 2.6-1.2-5.7 6.8-8.4 6-13.4 4 2.7 6.6 6.7 5.6 11.3 1.5-.8 2.1-2.4 2.3-3.5 4.5 7.2.6 13.8-5.7 16.6 2.4-3.3 2.3-6.9-1.4-10.4-.1 2.8-6.2 5.1-.8 10.3Z"/></svg><span>안전지킴 <b>방재</b></span></a>
+<nav id="menu" aria-label="주요 메뉴"><a href="#care">점검 안내</a><a href="#price">가격 기준</a><a href="#steps">진행 절차</a><a href="#faq">자주 묻는 질문</a></nav>
+<a class="topcta" href="#contact">무료 견적 받기 <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+<button id="hamb" aria-controls="menu" aria-expanded="false" aria-label="메뉴 열기"><i></i><i></i><i></i></button>
+</div></header>
+<main id="main">
+<div class="hero">
+<div class="art"><img fetchpriority="high" src="inspection.png" width="1774" height="887" alt="작업용 장갑을 낀 손과 소방 배관의 압력계, 붉은 밸브를 담은 가상 점검 장면"></div>
+<div class="wrap lead">
+<div class="line">소방시설 점검</div>
+<h1><span>점검 받다가 장사 접는 일 없게,</span>가격과 시간을<br>먼저 말씀드립니다<span class="period">.</span></h1>
+<p>영업 중에도 방해되지 않게 끝내고,<br class="mobile"> 필요한 것만 고치라고 말씀드립니다.<br>견적은 보신 뒤 결정하셔도 됩니다.</p>
+<div class="actions"><a class="button" href="#contact">30초 만에 견적 신청 <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a><a href="#price" class="see">가격 기준 보기 <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a></div>
+</div>
+<div class="tag">가상 연습작 · AI 제작</div>
+</div>
+<div class="offers"><ul class="wrap"><li><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke-width="2.7"/></svg>견적 무료</li><li><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke-width="2.7"/></svg>영업 중 점검 가능</li><li><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke-width="2.7"/></svg>필요한 것만 권유</li><li><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke-width="2.7"/></svg>결과는 사진과 쉬운 말로</li></ul></div>
+<section id="care"><div class="wrap">
+<div class="head"><span class="line">01 &nbsp; 점검 안내</span><h2>사장님이 제일 걱정하시는 네 가지</h2><p>미리 하나씩 답해 두었습니다.</p></div>
+<div class="concerns"><article><svg class="ill" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="34" height="26" rx="4"/><path d="M4 12h31M30 27h7V17h-7a5 5 0 0 0 0 10Z"/><path class="red" d="M10 18l3 10 3-9 3 9 3-10M9 22h14"/></svg><div><p class="question">“비용이 얼마나 나올까?”</p><h3>가격 기준을 먼저 보여 드립니다</h3><p>면적별 기준 금액을 아래에 공개하고, 현장 확인 뒤 최종 견적서를 드립니다. 견적서에 없는 비용은 받지 않습니다.</p></div></article><article><svg class="ill" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="21" r="15"/><path d="M6 4l-4 5m32-5 4 5M9 36l2-3m20 3-2-3"/><path class="red" d="M20 12v10l7 4"/></svg><div><p class="question">“영업에 지장 있으면 어쩌지?”</p><h3>영업 시간을 피해 진행합니다</h3><p>오픈 전이나 마감 후 등 사장님이 정하신 시간에 맞춥니다. 소요 시간은 방문 전에 알려 드립니다.</p></div></article><article><svg class="ill" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="32" height="29" rx="4"/><path d="M4 15h32M12 3v8m16-8v8"/><path class="red" d="M14 25l4 4 8-9"/></svg><div><p class="question">“과태료 맞으면 어떡하지?”</p><h3>점검 시기를 놓치지 않게 알려 드립니다</h3><p>다음 점검 시기를 결과지에 적어 드리고, 시기가 다가오면 먼저 연락드립니다.</p></div></article><article><svg class="ill" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h6l3-5h14l3 5h6a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V14a2 2 0 0 1 2-2Z"/><circle cx="20" cy="22" r="7.5" class="red"/><path d="M31 17h2"/></svg><div><p class="question">“바가지 쓰는 건 아닐까?”</p><h3>고칠 곳은 사진으로 보여 드립니다</h3><p>급한 것과 미뤄도 되는 것을 나눠 말씀드립니다. 불필요한 교체는 권하지 않습니다.</p></div></article></div>
+</div></section>
+<section id="price"><div class="wrap split">
+<div class="head"><span class="line">02 &nbsp; 가격 기준</span><h2>가격 기준 <small>(예시)</small></h2><p>건물 면적별 점검 시간과 기준 금액입니다.<br>최종 금액은 현장 확인 뒤 견적서로 확정합니다.</p></div>
+<div><table aria-label="건물 면적별 예시 점검 시간과 기준 금액"><thead><tr><th scope="col">건물 크기</th><th scope="col">점검 시간</th><th scope="col">기준 금액</th></tr></thead><tbody><tr><th scope="row">소형 상가<small>약 20평 이하</small></th><td>약 1시간</td><td>00만 원부터</td></tr><tr><th scope="row">중형 상가·사무실<small>약 50평</small></th><td>약 2시간</td><td>00만 원부터</td></tr><tr><th scope="row">공장·창고<small>100평 이상</small></th><td>반나절~1일</td><td>현장 확인 후 안내</td></tr></tbody></table>
+<p class="fine">※ 샘플 화면이라 금액은 비워 두었습니다. 실제 업체에서는 이 칸에 확정 금액을 넣습니다.</p></div>
+</div></section>
+<section id="steps"><div class="wrap process"><img class="cafe" src="cafe.png" width="1254" height="1254" alt="영업 전 카페에서 소화기와 점검표를 확인하는 가상 장면"><div><div class="head"><span class="line">03 &nbsp; 진행 절차</span><h2>맡기신 뒤에는 이렇게 진행됩니다</h2><p>언제 무엇을 하는지 미리 알려 드립니다.</p></div><ol class="steps"><li><em>01</em><div><h3>신청</h3><p>건물 종류와 면적만 알려 주세요. 1분이면 됩니다.</p></div></li><li><em>02</em><div><h3>견적서 전달</h3><p>방문 전에 시간과 금액을 먼저 보내 드립니다.</p></div></li><li><em>03</em><div><h3>현장 점검</h3><p>정해 주신 시간에 방문해 항목별로 확인하고 사진을 남깁니다.</p></div></li><li><em>04</em><div><h3>결과 안내</h3><p>급한 것, 미뤄도 되는 것, 다음 점검 시기를 쉬운 말로 정리해 드립니다.</p></div></li></ol></div></div></section>
+<section id="faq"><div class="wrap split"><div class="head"><span class="line">04 &nbsp; 자주 묻는 질문</span><h2>자주 묻는 질문</h2><p>전화하기 전에 궁금한 것부터 확인하세요.</p></div><div class="faqs"><details><summary>견적을 받고 안 맡겨도 되나요?</summary><p>네, 견적은 무료이고 거절하셔도 비용이 없습니다.</p></details><details><summary>영업 중에 와도 괜찮나요?</summary><p>손님이 적은 시간으로 맞춥니다. 점검 중에도 영업이 가능한 항목부터 진행합니다.</p></details><details><summary>점검에서 문제가 나오면 꼭 고쳐야 하나요?</summary><p>급한 것과 나중에 해도 되는 것을 나눠서 알려 드립니다. 선택은 사장님이 하십니다.</p></details><details><summary>결과는 어떻게 받나요?</summary><p>사진과 함께 정리한 결과지를 전달해 드리고, 다음 점검 시기도 적어 드립니다.</p></details></div></div></section>
+<section id="contact"><div class="wrap split">
+<div><div class="head"><span class="line">05 &nbsp; 무료 견적</span><h2>30초 견적 신청</h2><p>세 가지만 적어 주세요. 신청해도 비용은 없습니다.</p></div><p class="note">연락은 신청하신 시간대에만 드립니다.</p></div>
+<form id="form" autocomplete="off">
+<label>건물 종류<select required id="ty"><option value="">건물 종류 선택</option><option>상가</option><option>사무실</option><option>공장·창고</option><option>아파트·빌라</option></select></label>
+<label>대략적인 면적<input id="ar" type="text" maxlength="24" pattern="[ ]*(?=[0-9.]*[1-9])[0-9]+([.][0-9]+)?[ ]*(평|㎡|m²|m2|제곱미터)?[ ]*" required title="0보다 큰 면적을 숫자로 적어 주세요" placeholder="예시  30평"></label>
+<label>연락받기 편한 시간<select required id="tm"><option value="">시간대 선택</option><option>오전</option><option>오후</option><option>저녁</option></select></label>
+<button class="button" type="submit">무료 견적 받기 <svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button>
+<p id="result" role="status" aria-live="polite">샘플이라 실제로 전송되지 않습니다.</p>
+</form></div></section></main>
+<footer><div class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 42 46" class="mark" aria-hidden="true"><path fill="#ea3727" d="M21 1 40 8v12q0 15-19 25Q2 35 2 20V8Z"/><path fill="white" d="M21 6 35 11v9q0 11-14 19Q7 31 7 20v-9z"/><path fill="#e53626" d="M20.6 34c-6.7-2.6-10.1-7.6-9-13.5 1.1 1.8 2 2.3 3 2.6-1.2-5.7 6.8-8.4 6-13.4 4 2.7 6.6 6.7 5.6 11.3 1.5-.8 2.1-2.4 2.3-3.5 4.5 7.2.6 13.8-5.7 16.6 2.4-3.3 2.3-6.9-1.4-10.4-.1 2.8-6.2 5.1-.8 10.3Z"/></svg><span>안전지킴 <b>방재</b></span></a><p>가상 연습작 · AI 제작 · 실제 업체와 무관한 샘플입니다.<br>금액·시간은 모두 예시입니다.</p><a href="#top" aria-label="맨 위로" class="up"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a></div></footer>
+<aside class="dock" aria-label="무료 견적 바로가기"><div class="wrap"><div class="dockcopy"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6" stroke-width="2.7"/></svg><strong>견적은 무료입니다</strong><span>신청해도 비용이 생기지 않습니다. 연락은 신청하신 시간대에만 드립니다.</span></div>
+<a href="#contact" class="button"><span>견적은 무료</span><b>30초 견적 신청</b><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div></aside>
+<script>
+const q=s=>document.querySelector(s), menu=q('#hamb'), header=q('header');
+function openMenu(on){
+ header.classList.toggle('open',on);menu.setAttribute('aria-expanded',on);menu.setAttribute('aria-label',on?'메뉴 닫기':'메뉴 열기')
+}
+menu.onclick=()=>openMenu(!header.classList.contains('open'));
+document.addEventListener('click',e=>{if(!menu.contains(e.target)) openMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('open')){openMenu(false);menu.focus()}});
+header.addEventListener('focusout',e=>{if(e.relatedTarget&&!header.contains(e.relatedTarget))openMenu(false)});
+const result=q('#result'), form=q('#form');
+form.onsubmit=e=>{e.preventDefault();result.textContent='샘플 화면입니다. 실제 신청은 접수되지 않았어요.';result.classList.add('ok');result.scrollIntoView({block:'nearest'})};
+form.oninput=()=>{result.textContent='샘플이라 실제로 전송되지 않습니다.';result.classList.remove('ok')};
+const dock=q('.dock');
+function positionDock(){const heroButton=q('.actions .button').getBoundingClientRect();
+ const hide=q('#form').getBoundingClientRect().top<window.innerHeight*.70 || (heroButton.height>0&&heroButton.top>header.offsetHeight&&heroButton.bottom<window.innerHeight);dock.classList.toggle('hide',hide);dock.inert=hide}
+addEventListener('scroll',positionDock,{passive:true});addEventListener('resize',positionDock);positionDock();
+</script></body></html>
